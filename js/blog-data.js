@@ -12,6 +12,14 @@
 
 const POSTS = [
   {
+    slug: "episode-18-i-had-to-face-me",
+    title: "I Had to Face Me: Beasy Baybie on Foster Care, Prison, and the God Who Was Right There",
+    excerpt:
+      "Brandy \"Beasy Baybie\" Henshaw is a fixture of Atlanta radio \u2014 but when she sat down with Ed Averette and L Michelle Salvant, she didn't start with the accolades. She started with the childhood that nearly took her out.",
+    date: "2026-10-31",
+    tag: "Episode 18",
+  },
+  {
     slug: "episode-17-aged-out-not-counted-out",
     title: "The Birthday That Changes Everything",
     excerpt:

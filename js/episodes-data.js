@@ -9,6 +9,15 @@
 
 const EPISODES = [
   {
+    number: 18,
+    title: "I Had to Face Me: One Woman's Journey to Finding Her Purpose!",
+    guest: "Brandy \"Beasy Baybie\" Henshaw",
+    description:
+      "Radio personality Brandy \"Beasy Baybie\" Henshaw joins Ed Averette and L Michelle Salvant for one of the most transparent conversations in 4624 history \u2014 foster care, teen motherhood, homelessness, a felony and a prison cell, then the prayer she prayed when she wasn't sure God was real, the mirror moment that followed, and the second-chance life she is living now.",
+    youtubeId: "wpe24LxdmL8",
+    date: "2026-10-31",
+  },
+  {
     number: 17,
     title: "Aged Out, Not Counted Out",
     guest: "",
