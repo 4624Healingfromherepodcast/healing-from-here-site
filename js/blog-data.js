@@ -12,6 +12,14 @@
 
 const POSTS = [
   {
+    slug: "episode-19-scars-of-trauma",
+    title: "What Your Body Knows That You've Forgotten",
+    excerpt:
+      "There is a woman somewhere right now who has no knives in her kitchen and doesn't know why. On coping, swimming, and the difference between surviving your trauma and healing from it.",
+    date: "2026-11-14",
+    tag: "Episode 19",
+  },
+  {
     slug: "episode-18-i-had-to-face-me",
     title: "I Had to Face Me: Beasy Baybie on Foster Care, Prison, and the God Who Was Right There",
     excerpt:

@@ -9,6 +9,15 @@
 
 const EPISODES = [
   {
+    number: 19,
+    title: "The Scars of Trauma: Are You Healing or Just Coping?",
+    guest: "Shana David",
+    description:
+      "Relationship education specialist Shana David joins Ed Averette and L Michelle Salvant to unpack what trauma actually is, where generational patterns really come from, and how to stop coping and start healing — including her Three E's framework: Event, Experience, Effect.",
+    youtubeId: "H3fnPJ8RYFQ",
+    date: "2026-11-14",
+  },
+  {
     number: 18,
     title: "I Had to Face Me: One Woman's Journey to Finding Her Purpose!",
     guest: "Brandy \"Beasy Baybie\" Henshaw",
