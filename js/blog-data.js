@@ -12,10 +12,10 @@
 
 const POSTS = [
   {
-    slug: "episode-20-trauma-vows-truer-stories",
+    slug: "episode-20-trauma-vows",
     title: "The Promises You Made to Survive",
     excerpt:
-      "Nobody sits down as a child and decides to close themselves off. Dr. David C. Wang calls them trauma vows — the silent promises that kept us upright, and the question of whether they're still serving us now.",
+      "Nobody sits down as a child and decides to close themselves off. On the trauma vows we make to survive, the two roads that both lead nowhere, and the chapter still waiting for its ending.",
     date: "2026-12-05",
     tag: "Episode 20",
   },
