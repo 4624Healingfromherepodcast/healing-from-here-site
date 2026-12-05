@@ -9,6 +9,15 @@
 
 const EPISODES = [
   {
+    number: 20,
+    title: "Trauma Vows, Truer Stories & Healing One Chapter at a Time",
+    guest: "Dr. David C. Wang",
+    description:
+      "Licensed psychologist, Fuller Theological Seminary professor, and pastor Dr. David C. Wang joins Ed Averette and L Michelle Salvant to unpack trauma vows — the silent promises we make as children to survive — avoidance vs. rumination, and what it means to tell a truer story.",
+    youtubeId: "m1rf3dV_UWs",
+    date: "2026-12-05",
+  },
+  {
     number: 19,
     title: "The Scars of Trauma: Are You Healing or Just Coping?",
     guest: "Shana David",
